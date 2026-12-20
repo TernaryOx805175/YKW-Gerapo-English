@@ -1,7 +1,10 @@
+
 # YKW-Gerapo-English
 
 Yo-kai Watch: Gerapo Rhythm - unofficial English fan translation
 Not affiliated with or endorsed by LEVEL-5. Free. For game version 1.0.12.
+
+<img width="2357" height="1326" alt="Screenshot 2026-12-19 214849" src="https://github.com/user-attachments/assets/50eb7d87-3e46-48c3-a3fd-4c5fd20ef6bc" />
 
 YOU NEED
 - Windows PC with Python 3.13 (python.org) and Java
